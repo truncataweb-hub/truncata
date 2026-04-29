@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Truncata | Web Design</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="High-converting websites for local businesses">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>Truncata</h2>
+  <a href="#contact" class="btn">Get Your Website</a>
+</header>
+
+<section class="hero">
+  <h1>Websites That Bring You More Customers</h1>
+  <p>Custom, high-converting websites for local businesses.</p>
+  <div class="cta">
+    <a href="#contact" class="btn">Get Started</a>
+    <a href="https://wa.me/91XXXXXXXXXX" class="btn whatsapp">Chat on WhatsApp</a>
+  </div>
+</section>
+
+<section class="services">
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card">Custom Website Design</div>
+    <div class="card">Landing Pages</div>
+    <div class="card">Website Redesign</div>
+    <div class="card">Mobile Optimization</div>
+  </div>
+</section>
+
+<section class="portfolio">
+  <h2>Portfolio</h2>
+  <div class="grid">
+    <div class="card">Gym Website Concept</div>
+    <div class="card">Tattoo Studio Site</div>
+    <div class="card">Salon Booking Page</div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <h2>What Clients Say</h2>
+  <p>“Got more bookings within a week!”</p>
+  <p>“Super clean and professional website.”</p>
+</section>
+
+<section id="contact">
+  <h2>Let’s Build Your Website</h2>
+  <p>Get a reply within minutes.</p>
+  <a href="https://wa.me/91XXXXXXXXXX" class="btn whatsapp">Chat Now</a>
+</section>
+
+<a href="https://wa.me/91XXXXXXXXXX" class="whatsapp-float">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
